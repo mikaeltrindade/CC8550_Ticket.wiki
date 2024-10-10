@@ -69,7 +69,18 @@ Cliente | Usuário da   máquina de vender bilhetes.
 
 </body>
 
-----
+--------------------------------------------------------------------
+
+1.2 Diagrama dos Casos de Uso
+
+![image](https://github.com/user-attachments/assets/403833c7-d1bc-4e11-b8c4-323c05e910de)
+
+--------------------------------------------------------------------
+
+1.3 Especificação dos Casos de Uso
+
+1.3.1 CSU01 – Inserir dinheiro
+
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -158,6 +169,7 @@ Pontos de   Extensão | N/D
 </html>
 
 
+--------------------------------------------------------------------
 
 
 
