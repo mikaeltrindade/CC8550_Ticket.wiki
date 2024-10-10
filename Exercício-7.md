@@ -226,6 +226,7 @@ td
 	mso-font-charset:0;
 	text-align:center;
 	vertical-align:middle;
+	border:.5pt solid windowtext;
 	background:#0D1117;
 	mso-pattern:black none;
 	white-space:normal;}
@@ -236,6 +237,7 @@ td
 	mso-font-charset:0;
 	text-align:left;
 	vertical-align:middle;
+	border:.5pt solid windowtext;
 	background:#0D1117;
 	mso-pattern:black none;
 	white-space:normal;
@@ -250,13 +252,13 @@ td
 
 Fluxo   Principal |  
 -- | --
-Ações   do Ator | Ações do   Sistema
+Ações   do Ator | Ações   do Sistema
 1.   O Cliente insere uma nota de papelmoeda |  
-  | 2. O Sistema   mostra uma mensageminformando para o Cliente aguardaralguns instantes.
-  | 3. O Sistema   valida a nota de papel-moeda inserida
-  | 4. O Sistema   adiciona o valor ao saldodisponível.
-  | 5. O Sistema   informa que a nota de papelmoeda foi aceita.
-  | 6. O sistema   informa o saldo atual. Casode Uso é encerrado
+  | 2.   O Sistema mostra uma mensageminformando para o Cliente aguardaralguns   instantes.
+  | 3.   O Sistema valida a nota de papel-moeda inserida
+  | 4.   O Sistema adiciona o valor ao saldodisponível.
+  | 5.   O Sistema informa que a nota de papelmoeda foi aceita.
+  | 6.   O sistema informa o saldo atual. Casode Uso é encerrado
 
 
 
