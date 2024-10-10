@@ -1,4 +1,4 @@
-1. Requisitos
+1 Requisitos
 
 As estações de trem frequentemente fornecem máquinas de vender bilhetes que imprimem um bilhete quando um cliente insere a quantia correta para pagar a passagem. As máquinas mantêm uma soma total da quantidade de dinheiro que coletou durante toda sua operação.
 
@@ -182,7 +182,7 @@ Pontos de   Extensão | N/D
 
 --------------------------------------------------------------------
 
-2. Projeto Orientado a Objetos
+2 Projeto Orientado a Objetos
 
 2.1 Diagrama de Classes Principal
 
