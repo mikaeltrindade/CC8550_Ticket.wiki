@@ -170,20 +170,58 @@ Pontos de   Extensão | N/D
 
 
 --------------------------------------------------------------------
+--------------------------------------------------------------------
+--------------------------------------------------------------------
+--------------------------------------------------------------------
 
-<html>
-<body>
-<!--StartFragment-->
-Fluxo Principal |  
--- | --
-Ações do Ator | Ações do Sistema
-1. O Cliente insere uma nota de papelmoeda |  
-  | 2. O Sistema mostra uma mensageminformando para o Cliente aguardaralguns instantes.
-  | 3. O Sistema valida a nota de papel-moeda inserida
-  | 4. O Sistema adiciona o valor ao saldodisponível.
-  | 5. O Sistema informa que a nota de papelmoeda foi aceita.
-  | 6. O sistema informa o saldo atual. Casode Uso é encerrado
+1.4 Protótipos
 
-<!--EndFragment-->
-</body>
-</html>
+1.4.1 Tela principal
+
+![image](https://github.com/user-attachments/assets/2fb1cf5a-182e-4082-8df4-9409101daf30)
+
+--------------------------------------------------------------------
+
+2. Projeto Orientado a Objetos
+
+2.1 Diagrama de Classes Principal
+
+![image](https://github.com/user-attachments/assets/5ed1e711-97de-4122-be74-2c8a66f192d4)
+
+--------------------------------------------------------------------
+
+2.2 Diagrama de Classes de interação
+
+![image](https://github.com/user-attachments/assets/0203cf29-f9c9-4ea7-b590-09f85097c5bf)
+
+--------------------------------------------------------------------
+
+2.3 Diagrama de Sequência – Inserir dinheiro
+
+![image](https://github.com/user-attachments/assets/86e53a92-2a5d-4afa-8edd-78189bc47570)
+
+--------------------------------------------------------------------
+
+2.4 Diagrama de Sequência – Solicitar bilhete
+
+![image](https://github.com/user-attachments/assets/d9a4db99-7b1e-4577-b677-1a849ca62de4)
+
+--------------------------------------------------------------------
+
+2.5 Diagrama de Sequência – Solicitar troco
+
+![image](https://github.com/user-attachments/assets/1b5f86fa-4b2a-4b6a-94f3-5509f7745f3e)
+
+--------------------------------------------------------------------
+
+Observação: É importante salientar que estes diagramas representam apenas o fluxo principal dos casos
+de uso.
+
+--------------------------------------------------------------------
+
+
+
+
+
+
+
