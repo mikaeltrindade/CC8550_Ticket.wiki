@@ -170,6 +170,99 @@ Pontos de   Extensão | N/D
 
 --------------------------------------------------------------------
 
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\,";
+	mso-displayed-thousand-separator:"\.";}
+@page
+	{margin:.79in .51in .79in .51in;
+	mso-header-margin:.31in;
+	mso-footer-margin:.31in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{color:#F0F6FC;
+	font-size:12.0pt;
+	font-weight:700;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	background:#0D1117;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl66
+	{color:#F0F6FC;
+	font-size:12.0pt;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	text-align:left;
+	vertical-align:middle;
+	background:#0D1117;
+	mso-pattern:black none;
+	white-space:normal;
+	padding-left:9px;
+	mso-char-indent-count:1;}
+-->
+</style>
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+Fluxo   Principal |  
+-- | --
+Ações   do Ator | Ações do   Sistema
+1.   O Cliente insere uma nota de papelmoeda |  
+  | 2. O Sistema   mostra uma mensageminformando para o Cliente aguardaralguns instantes.
+  | 3. O Sistema   valida a nota de papel-moeda inserida
+  | 4. O Sistema   adiciona o valor ao saldodisponível.
+  | 5. O Sistema   informa que a nota de papelmoeda foi aceita.
+  | 6. O sistema   informa o saldo atual. Casode Uso é encerrado
+
+
+
+</body>
+
+</html>
 
 
 --------------------------------------------------------------------
